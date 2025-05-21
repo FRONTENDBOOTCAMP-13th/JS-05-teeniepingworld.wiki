@@ -1,4 +1,3 @@
-# ✅ Git Commit Convention
 
 - 팀원 간 커밋 스타일을 통일하여 협업 효율을 높였습니다.
 
