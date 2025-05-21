@@ -147,7 +147,7 @@ function cardAllTurn(setTime = 1500) {
 
 ```
 
-## 배경은 on/off
+## sound on/off
 ```ts
 bgmBtn.addEventListener('click', function () {
   isMuted = !isMuted;
