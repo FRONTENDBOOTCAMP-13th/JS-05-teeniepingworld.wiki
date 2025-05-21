@@ -45,6 +45,118 @@
 
 ## 🔹 게임 종료 배너
 
+<br><br>
+
+# 티니핑 카드게임 - TypeScript 핵심 로직 설명
+
+## 메인 흐름
+
+1. 난이도 정보는 `sessionStorage.getItem("level")`에서 불러옴  
+2. 난이도에 따라 카드 쌍 수(`cardCount`) 결정  
+3. `gameInit(cardCount)` → 카드쌍 데이터 배열 생성  
+4. `cardShuffle()`로 카드 섞기  
+5. `cardSetting()`으로 DOM에 카드 렌더링 및 이벤트 연결  
+6. 게임 시작 시 `startTimer()` 호출, 시간 흐름과 점수 계산 시작  
+7. 카드 클릭 → `cardClick()` → `checkMatch()`에서 매칭 판별
+
+---
+
+## 카드 생성 및 섞기
+
+```ts
+function gameInit(count: number): cardData[] {
+  const cards: cardData[] = [];
+  for (let i = 1; i <= count; i++) {
+    const value = `card-${i}`;
+    const src = pingSrc[i];
+    cards.push({ id: 2 * i - 1, value, src });
+    cards.push({ id: 2 * i, value, src });
+  }
+  return cards;
+}
+
+function cardShuffle(inputCards: cardData[]): cardData[] {
+  for (let i = inputCards.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [inputCards[i], inputCards[j]] = [inputCards[j], inputCards[i]];
+  }
+  return inputCards;
+}
+```
+
+## 카드 DOM 생성
+```ts
+function addCard(data: cardData) {
+  const div = document.createElement('div');
+  div.dataset.id = data.id.toString();
+  div.dataset.value = data.value;
+  div.classList.add('card');
+}
+```
+
+## 카드 클릭 및 매칭 판별
+```ts
+function cardClick(card: HTMLElement) {
+  if (card.classList.contains('flip') || flipCheck.length >= 2) return;
+
+  card.classList.add('flip');
+  flipCheck.push(card);
+
+  if (flipCheck.length === 2) checkMatch();
+}
+
+function checkMatch() {
+  const [card1, card2] = flipCheck;
+  if (card1.dataset.value === card2.dataset.value) {
+    card1.classList.add('checked');
+    card2.classList.add('checked');
+    correct();
+  } else {
+    setTimeout(() => {
+      card1.classList.remove('flip');
+      card2.classList.remove('flip');
+    }, 600);
+  }
+  flipCheck = [];
+}
+```
+
+## 타이머 로직
+```ts
+function startTimer(time: number): number {
+  const timeId = setInterval(() => {
+    time--;
+    if (time < 0) {
+      clearInterval(timeId);
+      gameover();
+      openbanner();
+    }
+  }, 1000);
+  return timeId;
+}
+```
+
+### 티니핑 찬스(힌트 기능)
+```ts
+function cardAllTurn(setTime = 1500) {
+  cards.forEach((card) => {
+    card.classList.add('turn');
+    setTimeout(() => card.classList.remove('turn'), setTime);
+  });
+}
+
+```
+
+## 배경은 on/off
+```ts
+bgmBtn.addEventListener('click', function () {
+  isMuted = !isMuted;
+  bgm.muted = isMuted;
+});
+```
+
+
+
 🔗 [홈으로 돌아가기](Home)  
 
 > 이 문서는 멋쟁이사자처럼 13기 5팀 Type5cript의 협업 규칙을 정리한 문서입니다.  
