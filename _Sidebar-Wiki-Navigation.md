@@ -5,7 +5,7 @@
 - [[코딩 컨벤션 | Coding-Convention]]
 - [[커밋 컨벤션 | Commit-Convention]]
 - [[PR 가이드 | Pull-Request-Guide]]
-- [[폴더 구조 | Folder-Structure.md]]
+- [[폴더 구조 | Folder-Structure]]
 
 ### :joystick: 미니게임 문서
 
