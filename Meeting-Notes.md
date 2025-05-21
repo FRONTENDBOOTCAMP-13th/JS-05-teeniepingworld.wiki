@@ -18,6 +18,6 @@
     <td align="center">[[20 | https://www.notion.so/25-05-20-1f973873401a800d8370f7b673f7e249?pvs=4]]<br/>-</td>
     <td align="center">[[21 | https://www.notion.so/25-05-21-1fa73873401a802dab78f3d17d1f40a8?pvs=4]]<br/>-</td>
     <td align="center">[[22 | ]]<br/>최종 배포</td>
-    <td align="center">[[23 | ]]<br/>최종 발표</td>
+    <td align="center">[[23 | ]]<br/>발표</td>
   </tr>
 </table>
