@@ -66,5 +66,5 @@ feature/43-teeniepinggame(UI)-000
 
 ## 6. 글꼴 사용
 
-- **본문**: [넥슨 메이플스토리체](https://noonnu.cc/font_page/427)  
+- **본문**: [넥슨 메이플스토리체](https://noonnu.cc/font_page/428#google_vignette)  
 - **타이틀**: [한나는 열한살체](https://www.woowahan.com/fonts)
