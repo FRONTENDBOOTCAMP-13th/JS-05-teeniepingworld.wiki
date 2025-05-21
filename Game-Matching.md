@@ -5,9 +5,7 @@
 
 ## 사용 기술 스택
 - Vite + TypeScript
-- HTML5 / CSS3 (반응형 디자인)
-- Vanilla JS 모듈 관리
-- GitHub Actions (배포 자동화)
+- HTML5 / CSS3
 
 ## 주요 기능
 - 난이도 선택 (쉬움 / 보통 / 어려움)
