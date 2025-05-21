@@ -1,4 +1,3 @@
-# 🧑‍💻 Team Project Coding Convention
 
 ## 1. 공통 규칙
 
