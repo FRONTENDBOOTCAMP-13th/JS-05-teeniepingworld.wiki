@@ -2,7 +2,7 @@
 
 ### :wrench: 개발 관련 문서
 
-- [[Coding-Convention]]
+- [[코딩 컨벤션 | Coding-Convention]]
 - [커밋 컨벤션](./Commit-Convention.md)
 - [PR 가이드](./Pull-Request-Guide.md)
 - [폴더 구조](./Folder-Structure.md)
