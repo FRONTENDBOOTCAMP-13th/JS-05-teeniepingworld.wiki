@@ -10,9 +10,9 @@ Teenieping World 프로젝트 위키에 오신 것을 환영합니다!
 **Teenieping World**는 4개의 미니게임으로 구성된 어린이용 웹 기반 게임입니다.
 HTML, CSS, TypeScript를 기반으로 개발되었으며, 협업과 안정성을 고려한 구조를 갖추고 있습니다.
 
-<!-- ### 배포 사이트
+### 배포 사이트
 
-🎮 [Teenieping World 바로가기]() -->
+🎮 [Teenieping World 바로가기](https://teeniepingworld.netlify.app/)
 
 ---
 
