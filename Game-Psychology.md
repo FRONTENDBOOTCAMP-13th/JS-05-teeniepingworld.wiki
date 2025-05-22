@@ -40,7 +40,7 @@
 
 
 ## 게임 시작 화면
-![](https://github.com/user-attachments/assets/3cd097af-292e-4756-becd-7725e1837c45)
+<img src="https://github.com/user-attachments/assets/3cd097af-292e-4756-becd-7725e1837c45" width="600"/>
 
 
 ## Q&A 화면
