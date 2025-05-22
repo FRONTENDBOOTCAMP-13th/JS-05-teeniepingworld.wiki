@@ -193,3 +193,17 @@ function getMbti(result: string[]) {
   return mainresult;
 }
 ```
+# 파일구조
+
+```
+/typescript
+├── typescript  
+|   |-- fixData.ts          # 질문 답변 데이터
+|   |-- mainTypeTest.ts  
+|   ├── findGame.ts         # 전체 게임 루프
+|   ├── findGameMainUI.ts   # 세팅
+|   ├── findGameRound.ts    # 라운드 진행 처리
+|   └── findGameUtils.ts    # 유틸 함수 (랜덤, 타이머 등)
+└── types         
+    └── findGameTypes.ts    # 타입 정의
+```
