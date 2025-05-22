@@ -199,11 +199,10 @@ function getMbti(result: string[]) {
 /typescript
 ├── typescript  
 |   |-- fixData.ts          # 질문 답변 데이터
-|   |-- mainTypeTest.ts  
-|   ├── findGame.ts         # 전체 게임 루프
-|   ├── findGameMainUI.ts   # 세팅
-|   ├── findGameRound.ts    # 라운드 진행 처리
-|   └── findGameUtils.ts    # 유틸 함수 (랜덤, 타이머 등)
-└── types         
-    └── findGameTypes.ts    # 타입 정의
+|   |-- mainTypeTest.ts     # 질문 답변 데이터가 돌아가는 페이지
+|   ├── pingData.ts         # 티니핑 정보 데이터
+|   ├── pingExpData.ts      # mbti 성격 정보 데이터
+|   ├── resultModal.ts      # 공유하기 기능
+|   |-- resultType.ts       # 결과 페이지    
+└── └── typeTestStart.ts.   # 시작 페이지 (오디오)  
 ```
