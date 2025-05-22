@@ -44,9 +44,13 @@
 
 
 ## Q&A 화면
+<img src="https://github.com/user-attachments/assets/a8c6d0fd-d739-4d7c-ba6e-4730750026c3" width="600"/>
 
 
 ## 게임 결과 화면
+
+<img src="https://github.com/user-attachments/assets/91982673-0593-4850-8303-2af8449cfac9)" width="600"/>
+<img src="https://github.com/user-attachments/assets/ade41044-e16a-4bca-92f2-9cf2fdd915a9)" width="600"/>
 
 
 # 핵심 로직 설명
