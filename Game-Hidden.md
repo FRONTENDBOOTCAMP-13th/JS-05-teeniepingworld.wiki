@@ -26,7 +26,7 @@
       <sub>튜토리얼</sub>
     </td>
     <td align="center">
-<img width="1063" alt="image" src="https://github.com/user-attachments/assets/703cf96d-fb01-4476-baf3-3ec8f9ab3a2f" /><br/>
+<img width="1006" alt="image" src="https://github.com/user-attachments/assets/443d006c-02d3-4f44-a0ff-1fbdd28cebd0" /><br/>
       <sub>환경설정</sub>
     </td>
   </tr>
