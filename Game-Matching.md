@@ -39,11 +39,15 @@
 
 # 게임 화면 미리보기
 
-## * 게임 시작 화면
+## * 게임 시작 화면  
+<img src="https://github.com/user-attachments/assets/62ef8282-41f4-4bdf-899b-144302c87e3b" width="600"/>
 
-## * 카드 매칭 중
+## * 카드 매칭 중  
+<img src="https://github.com/user-attachments/assets/33d5ca67-4d02-4440-b901-f416073d070d" width="600"/>
 
-## * 게임 종료 배너
+## * 게임 종료 배너  
+<img src="https://github.com/user-attachments/assets/c6b9c268-b878-4900-8a1d-e3e5a1ce7882" width="600"/>
+
 
 <br><br>
 
